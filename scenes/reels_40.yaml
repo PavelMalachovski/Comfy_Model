@@ -1,0 +1,483 @@
+# 40 Reels clips (~7.5 s each) for Instagram: pilates, yoga, Dubai life. Tier instagram (SFW).
+# One Qwen+LoRA keyframe -> one Wan 2.2 I2V segment, 121 frames at 16 fps, FILM x2 -> 32 fps, 704x1280.
+# 8 themes x 5 clips (r1..r8). Machine A: r1-r4, machine B: r5-r8 (see docs/guide/18-reels.md).
+#   .venv/bin/python scripts/video_keys.py keys  scenes/reels_40.yaml --out out/dev/reels-40 --variants 1 --only <ids>
+#   .venv/bin/python scripts/video_keys.py video scenes/reels_40.yaml --out out/dev/reels-40 --set 1 --only <ids>
+videos:
+- id: r1-01-curtains
+  tier: instagram
+  base:
+    seed: 31000
+    prompt: half-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea, early sunrise light, she stands at the window holding the light linen curtains open with both hands, looking out at the sea, fitted sage green sports
+      top and high-waisted sage green leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly pulls the linen curtains open, sunrise light floods the room, she turns her head back over her shoulder and smiles at the camera, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r1-02-matcha-whisk
+  tier: instagram
+  base:
+    seed: 31100
+    prompt: half-body photo taken by a friend in the open kitchen of her Dubai Marina apartment with a white stone counter, oak cabinets, a tall olive tree in a white pot and a window with a view of marina
+      towers and the sea, morning daylight, she stands behind the counter whisking matcha in a ceramic bowl with a bamboo whisk, looking down at the bowl, fitted sage green sports top and high-waisted sage
+      green leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she whisks the green matcha in quick small movements, then stops, looks up at the camera and smiles softly, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r1-03-iced-matcha
+  tier: instagram
+  base:
+    seed: 31200
+    prompt: half-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea, morning daylight, she stands by the window holding a tall glass of iced matcha with ice cubes, looking out at the sea, fitted sage green sports top
+      and high-waisted sage green leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she takes a slow sip of iced matcha through a straw, ice moves in the glass, she lowers the glass and looks at the sea with a calm face, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r1-04-unroll-mat
+  tier: instagram
+  base:
+    seed: 31300
+    prompt: full-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea, morning daylight, she is bent forward unrolling a grey yoga mat on the floor with both hands, fitted sage green sports top and high-waisted sage green
+      leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she unrolls the grey yoga mat across the floor in one smooth movement, straightens up and brushes a strand of hair back, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r1-05-sit-breathe
+  tier: instagram
+  base:
+    seed: 31400
+    prompt: full-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea, morning daylight, she sits cross-legged on a grey yoga mat, hands resting on her knees, eyes closed, calm face, fitted sage green sports top and high-waisted
+      sage green leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she breathes in slowly, her shoulders rise and fall, then she opens her eyes and looks into the camera with a soft warm smile, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r2-01-beach-walk
+  tier: instagram
+  base:
+    seed: 32000
+    prompt: full-body photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, she walks along the waterline carrying
+      a rolled purple yoga mat under her arm, looking toward the sea, fitted terracotta sports top and high-waisted terracotta leggings, high ponytail, she is alone, natural skin texture, light everyday
+      makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she walks slowly along the waterline toward the camera, small waves wash the sand, the wind moves her ponytail, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r2-02-beach-mat
+  tier: instagram
+  base:
+    seed: 32100
+    prompt: full-body photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, she is bent forward unrolling a
+      purple yoga mat on the sand, fitted terracotta sports top and high-waisted terracotta leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid
+      phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she unrolls the yoga mat on the sand and smooths it with her hands, then stands up and looks at the sunrise, the wind moves her hair, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r2-03-sun-salutation
+  tier: instagram
+  base:
+    seed: 32200
+    prompt: full-body photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, she stands on a purple yoga mat
+      facing the sea in profile, arms by her sides, fitted terracotta sports top and high-waisted terracotta leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail
+      polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly raises both arms overhead in a sun salutation, palms meeting above her head, her face lifted to the sun, calm controlled yoga movement, static handheld phone video, realistic natural
+      motion
+    frames: 121
+- id: r2-04-tree-pose
+  tier: instagram
+  base:
+    seed: 32300
+    prompt: full-body photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, she stands in tree pose on a purple
+      yoga mat facing the camera, palms together at her chest, smiling, fitted terracotta sports top and high-waisted terracotta leggings, high ponytail, she is alone, natural skin texture, light everyday
+      makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she holds tree pose and sways a little, catches her balance, laughs softly and raises her joined palms overhead, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r2-05-sit-sea
+  tier: instagram
+  base:
+    seed: 32400
+    prompt: full-body photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, she sits on a purple yoga mat hugging
+      her knees, looking at the sea, fitted terracotta sports top and high-waisted terracotta leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid
+      phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she sits hugging her knees and watches the waves, the wind moves her hair, then she turns her head to the camera and smiles, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r3-01-studio-arrive
+  tier: instagram
+  base:
+    seed: 33000
+    prompt: full-body photo taken by a friend in a bright pilates studio in Dubai with white walls, oak floor, reformer machines and big windows with soft daylight, she walks into the studio with a white
+      towel over one shoulder and a water bottle in her hand, fitted navy sports top and high-waisted navy leggings, grey grip socks, high ponytail, she is alone, natural skin texture, light everyday makeup,
+      oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she walks into the studio, puts the water bottle down on a reformer and pulls her ponytail tighter, smiling, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r3-02-reformer
+  tier: instagram
+  base:
+    seed: 33100
+    prompt: full-body side view photo taken by a friend in a bright pilates studio in Dubai with white walls, oak floor, reformer machines and big windows with soft daylight, she lies on her back on a reformer
+      doing footwork, legs bent, hands holding the straps of the reformer, calm face, fitted navy sports top and high-waisted navy leggings, grey grip socks, high ponytail, she is alone, natural skin texture,
+      light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she pushes the reformer carriage out with her legs and slowly returns, steady controlled pilates rhythm, calm breathing, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r3-03-side-plank
+  tier: instagram
+  base:
+    seed: 33200
+    prompt: full-body side view photo taken by a friend in a bright pilates studio in Dubai with white walls, oak floor, reformer machines and big windows with soft daylight, she is in a high plank on a
+      grey mat with straight arms, body in a straight line, looking down at the mat, fitted navy sports top and high-waisted navy leggings, grey grip socks, high ponytail, she is alone, natural skin texture,
+      light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: from a high plank she smoothly rotates onto her right hand into a side plank, lifts her top arm straight up toward the ceiling and smiles at the camera, controlled pilates movement, static handheld
+      phone video, realistic natural motion
+    frames: 121
+- id: r3-04-water-laugh
+  tier: instagram
+  base:
+    seed: 33300
+    prompt: half-body photo taken by a friend in a bright pilates studio in Dubai with white walls, oak floor, reformer machines and big windows with soft daylight, she sits on the edge of a reformer holding
+      a water bottle, slightly out of breath, smiling, fitted navy sports top and high-waisted navy leggings, grey grip socks, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood
+      nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she drinks from the water bottle, lowers it and laughs at something off camera, catching her breath, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r3-05-towel-thumbs
+  tier: instagram
+  base:
+    seed: 33400
+    prompt: half-body photo taken by a friend in a bright pilates studio in Dubai with white walls, oak floor, reformer machines and big windows with soft daylight, she stands with a white towel over her
+      shoulder, a little sweaty, happy face, fitted navy sports top and high-waisted navy leggings, grey grip socks, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail
+      polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she wipes her forehead with the towel, then gives the camera a thumbs up and a big smile, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r4-01-split-fold
+  tier: instagram
+  base:
+    seed: 34000
+    prompt: full-body side view photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor,
+      a floor-to-ceiling window with a view of marina towers and the sea, soft morning daylight, she sits on a grey yoga mat in full front splits, torso upright, both arms raised overhead, calm face, fitted
+      burgundy sports top and high-waisted burgundy leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: in full front splits she breathes in, then slowly folds her torso forward over her front leg, hands sliding along the leg, legs stay in the splits, calm controlled yoga movement, static handheld
+      phone video, realistic natural motion
+    frames: 121
+- id: r4-02-forward-fold
+  tier: instagram
+  base:
+    seed: 34100
+    prompt: full-body side view photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor,
+      a floor-to-ceiling window with a view of marina towers and the sea, soft morning daylight, she stands on a grey yoga mat in a deep standing forward fold, palms flat on the mat, legs straight, fitted
+      burgundy sports top and high-waisted burgundy leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she holds the forward fold, then slowly rolls up through her spine to standing, her head comes up last, she exhales and smiles, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r4-03-cobra
+  tier: instagram
+  base:
+    seed: 34200
+    prompt: full-body side view photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor,
+      a floor-to-ceiling window with a view of marina towers and the sea, soft morning daylight, she lies on her stomach on a grey yoga mat, hands under her shoulders, fitted burgundy sports top and high-waisted
+      burgundy leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly presses up into cobra pose, chest lifting, arms straightening, head lifting toward the ceiling, calm controlled yoga movement, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r4-04-side-bend
+  tier: instagram
+  base:
+    seed: 34300
+    prompt: full-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea, soft morning daylight, she stands on a grey yoga mat facing the camera, right arm raised overhead, fitted burgundy sports top and high-waisted burgundy
+      leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly bends sideways to the left with her right arm reaching over her head, holds, then comes back to center and smiles, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r4-05-butterfly
+  tier: instagram
+  base:
+    seed: 34400
+    prompt: full-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea, soft morning daylight, she sits on a grey yoga mat in butterfly pose, knees open wide, hands holding her ankles, back straight, fitted burgundy sports
+      top and high-waisted burgundy leggings, high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she gently moves her knees up and down in butterfly pose, then folds forward a little and looks up at the camera with a smile, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r5-01-promenade
+  tier: instagram
+  base:
+    seed: 35000
+    prompt: full-body photo taken by a friend on the Dubai Marina waterfront promenade with palm trees, white yachts in the marina and glass towers, late afternoon sun, she walks along the promenade toward
+      the camera, light white linen shirt dress, small gold hoop earrings, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she walks slowly along the promenade toward the camera, the breeze moves her hair and dress, yachts rock gently in the background, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r5-02-cafe-matcha
+  tier: instagram
+  base:
+    seed: 35100
+    prompt: half-body photo taken by a friend on a cafe terrace by the sea in Dubai Marina, white table, she sits at the table with a glass of iced matcha, light white linen shirt dress, small gold hoop
+      earrings, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she puts the glass of iced matcha on the table, turns her head toward the sea and smiles, light breeze in her hair, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r5-03-yachts
+  tier: instagram
+  base:
+    seed: 35200
+    prompt: half-body photo taken by a friend on the Dubai Marina waterfront promenade with palm trees, white yachts in the marina and glass towers, she leans with her forearms on the railing looking at
+      the yachts, back three-quarter view, light white linen shirt dress, small gold hoop earrings, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish,
+      candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she watches the yachts, then slowly turns her head back over her shoulder and looks at the camera with a soft smile, breeze in her hair, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r5-04-palms-sunset
+  tier: instagram
+  base:
+    seed: 35300
+    prompt: half-body photo taken by a friend under palm trees by the sea in Dubai at sunset, warm golden light on her face, light white linen shirt dress, small gold hoop earrings, long dark hair loose,
+      she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she tucks her hair behind her ear in the warm sunset light, palm leaves move in the wind, she smiles softly at the camera, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r5-05-fruit-bag
+  tier: instagram
+  base:
+    seed: 35400
+    prompt: full-body photo taken by a friend on a quiet street in Dubai Marina in warm evening light, she walks carrying a paper bag with fruit and green leaves sticking out, light white linen shirt dress,
+      small gold hoop earrings, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she walks toward the camera carrying the paper bag, takes out an orange, looks at it and smiles, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r6-01-balcony-night
+  tier: instagram
+  base:
+    seed: 36000
+    prompt: half-body photo taken by a friend on the balcony of her high-rise apartment in Dubai Marina at night, glass railing, glowing marina towers and city lights behind her, warm light from the living
+      room on her face, she leans on the railing with her back to the camera holding a glass of water, oversized white linen shirt and soft beige lounge trousers, long dark hair, she is alone, natural skin
+      texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she looks at the night marina lights, a light breeze moves her hair, then she slowly turns around, leans her back against the railing and smiles at the camera, city lights twinkle, static handheld
+      phone video, realistic natural motion
+    frames: 121
+- id: r6-02-book-sofa
+  tier: instagram
+  base:
+    seed: 36100
+    prompt: full-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea in the evening, warm lamp light, city lights outside, she sits on the cream sofa with her legs tucked under her, reading a book, oversized white linen
+      shirt and soft beige lounge trousers, long dark hair, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she turns a page of the book, then looks up from it at the camera with a calm smile, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r6-03-tea
+  tier: instagram
+  base:
+    seed: 36200
+    prompt: half-body photo taken by a friend in the open kitchen of her Dubai Marina apartment with a white stone counter, oak cabinets, a tall olive tree in a white pot and a window with a view of marina
+      towers and the sea in the evening, warm lamp light, she pours hot tea from a white teapot into a white cup, steam rising, oversized white linen shirt and soft beige lounge trousers, long dark hair,
+      she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she pours tea slowly into the cup, steam rises, she wraps both hands around the cup and breathes in the warmth, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r6-04-hair-down
+  tier: instagram
+  base:
+    seed: 36300
+    prompt: half-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea in the evening, warm lamp light, she stands with her hair in a high ponytail, both hands raised to the hair tie, oversized white linen shirt and soft
+      beige lounge trousers, long dark hair in a high ponytail, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she pulls the hair tie out, her long dark hair falls onto her shoulders, she shakes it loose and smiles, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r6-05-candle-window
+  tier: instagram
+  base:
+    seed: 36400
+    prompt: half-body photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor, a floor-to-ceiling
+      window with a view of marina towers and the sea at night, a lit candle on the travertine coffee table, city lights outside the window, she sits by the window looking out, oversized white linen shirt
+      and soft beige lounge trousers, long dark hair, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: the candle flame flickers, she watches the city lights, slowly closes her eyes and smiles peacefully, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r7-01-sunrise-face
+  tier: instagram
+  base:
+    seed: 37000
+    prompt: close-up portrait photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, her face and shoulders,
+      golden light on her skin, wind in her hair, simple white tank top, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: the wind moves her hair across her face, she gently smiles and looks into the camera, golden light on her skin, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r7-02-laugh
+  tier: instagram
+  base:
+    seed: 37100
+    prompt: close-up portrait photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor,
+      a floor-to-ceiling window with a view of marina towers and the sea, soft daylight, her face and shoulders, she laughs with one hand near her mouth, simple white tank top, long dark hair loose, she
+      is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she laughs naturally, covering her mouth with her hand, then lowers the hand and smiles at the camera, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r7-03-hair-tuck
+  tier: instagram
+  base:
+    seed: 37200
+    prompt: close-up portrait photo taken by a friend in her living room in a Dubai Marina apartment with a low cream sofa, a black leather armchair, a round travertine coffee table, oak herringbone floor,
+      a floor-to-ceiling window with a view of marina towers and the sea, soft daylight, her face and shoulders, looking slightly to the side, simple white tank top, long dark hair loose, she is alone,
+      natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly tucks a strand of hair behind her ear and turns her eyes to the camera with a soft smile, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r7-04-eyes-open
+  tier: instagram
+  base:
+    seed: 37300
+    prompt: close-up portrait photo taken by a friend on a quiet wide sand beach in Dubai at sunrise, calm turquoise sea, soft golden low sun, marina towers far away in the haze, her face and shoulders,
+      eyes closed, calm face, simple white tank top, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she breathes in slowly with her eyes closed, the wind moves her hair, then she opens her eyes and looks straight into the camera, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r7-05-turn-smile
+  tier: instagram
+  base:
+    seed: 37400
+    prompt: close-up portrait photo taken by a friend on the Dubai Marina waterfront promenade with palm trees, white yachts in the marina and glass towers, her face and shoulders in profile looking at
+      the sea, simple white tank top, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly turns her head from the sea to the camera and breaks into a warm smile, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r8-01-dune-walk
+  tier: instagram
+  base:
+    seed: 38000
+    prompt: full-body photo taken by a friend on a high golden sand dune in the Dubai desert at sunrise, rippled sand, soft warm low sun, wide empty horizon, she walks along the crest of the dune away from
+      the sun, loose white linen shirt over a beige sports top and beige linen trousers, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone
+      photo
+  keys:
+  - base
+  segments:
+  - prompt: she walks slowly along the crest of the dune, the wind lifts sand and moves her shirt and hair, long shadow on the sand, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r8-02-sand-fingers
+  tier: instagram
+  base:
+    seed: 38100
+    prompt: half-body photo taken by a friend on a high golden sand dune in the Dubai desert at sunrise, rippled sand, soft warm low sun, wide empty horizon, she sits on the sand, holding a handful of sand,
+      loose white linen shirt over a beige sports top and beige linen trousers, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she lets the sand run slowly through her fingers, the wind carries it away, she smiles at the camera, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r8-03-arms-open
+  tier: instagram
+  base:
+    seed: 38200
+    prompt: full-body photo taken by a friend on a high golden sand dune in the Dubai desert at sunrise, rippled sand, soft warm low sun, wide empty horizon, she stands facing the sun with her arms slightly
+      open, eyes closed, loose white linen shirt over a beige sports top and beige linen trousers, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail polish, candid
+      phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she slowly opens her arms wide to the wind, her shirt and hair move, she breathes in with her eyes closed, static handheld phone video, realistic natural motion
+    frames: 121
+- id: r8-04-warrior
+  tier: instagram
+  base:
+    seed: 38300
+    prompt: full-body side view photo taken by a friend on a high golden sand dune in the Dubai desert at sunrise, rippled sand, soft warm low sun, wide empty horizon, backlit by the low sun, she stands
+      on the sand in warrior two pose, arms stretched wide, loose white linen shirt over a beige sports top and beige linen trousers, long dark hair loose, she is alone, natural skin texture, light everyday
+      makeup, oxblood nail polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she holds warrior two pose, then slowly straightens her front leg and lowers her arms, calm controlled yoga movement, backlight glows around her, static handheld phone video, realistic natural
+      motion
+    frames: 121
+- id: r8-05-water
+  tier: instagram
+  base:
+    seed: 38400
+    prompt: half-body photo taken by a friend on a high golden sand dune in the Dubai desert at sunrise, rippled sand, soft warm low sun, wide empty horizon, bright morning sun, she holds a water bottle,
+      squinting a little at the sun, loose white linen shirt over a beige sports top and beige linen trousers, long dark hair loose, she is alone, natural skin texture, light everyday makeup, oxblood nail
+      polish, candid phone photo
+  keys:
+  - base
+  segments:
+  - prompt: she drinks from the water bottle, lowers it, squints at the sun and smiles at the camera, static handheld phone video, realistic natural motion
+    frames: 121
