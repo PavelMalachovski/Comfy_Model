@@ -1,0 +1,193 @@
+# Fanvue studio lingerie shoot, 1 Dec 2026: 3 sets (black lace, bordeaux satin, white bodysuit with black piping)
+# x 10 poses from the operator's references (DWPose skeleton only, never the person in the reference).
+# Studio look from character/profile_studio_40.yaml. Colour renders; the B&W versions come from scripts/bw_grade.py.
+# References: rename the 10 files in out/reference/photo_ref to p01.jpg ... p10.jpg (see docs/guide/19-studio-shoot.md).
+#   .venv/bin/python scripts/ref_poses.py scenes/fv_studio_lingerie.yaml --out out/dev/fv-studio --url http://127.0.0.1:8190
+tier: fanvue
+count: 2
+profile: character/profile_studio_40.yaml
+scenes:
+- id: st-b-p01-recline
+  seed: 50000
+  prompt: full-body photo, she reclines on the floor on her side propped up on one straight arm, legs extended to the side, her head turned away looking off camera with a calm sultry gaze, she is alone
+    in a professional photo studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks,
+    long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p01.jpg
+- id: st-b-p02-closeup
+  seed: 50010
+  prompt: extreme close-up of one half of her face, one dark brown eye, cheekbone and lips, loose strands of dark hair across the frame, intense calm look, she is alone in a professional photo studio, long
+    dark brunette hair in a sleek high ponytail
+  size:
+  - 896
+  - 1120
+- id: st-b-p03-quad-stretch
+  seed: 50020
+  prompt: full-body side view photo, she stands on one leg holding her other ankle behind her with both hands in a standing quad stretch, eyes lowered, head tilted down, she is alone in a professional photo
+    studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair
+    in a sleek high ponytail
+  ref: out/reference/photo_ref/p03.jpg
+- id: st-b-p04-arch-crop
+  seed: 50030
+  prompt: cropped photo from her neck to her thighs, her body arched on one hand and one knee, chin lifted out of frame, side view, focus on the curve of her back and waist, she is alone in a professional
+    photo studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks, long dark brunette
+    hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p04.jpg
+  appearance: 40-year-old woman, mature adult body, lean athletic figure, narrow waist, full high bust, long slim legs, natural skin with visible fine pores, glossy oxblood red manicured nails, long dark
+    brunette hair
+- id: st-b-p05-hip-sit
+  seed: 50040
+  prompt: full-body photo, she sits on one hip on the floor with one leg folded under her, leaning on one straight arm, looking straight into the camera with a confident calm gaze, she is alone in a professional
+    photo studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks, long dark brunette
+    hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p05.jpg
+- id: st-b-p06-back-hair
+  seed: 50050
+  prompt: photo from behind from her head to her thighs, she stands with her back to the camera, both hands raised twisting her ponytail, defined shoulders and back, she is alone in a professional photo
+    studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p06.jpg
+- id: st-b-p07-side-look
+  seed: 50060
+  prompt: three-quarter photo from the side, she stands in profile with one arm across her chest, turning her head over her shoulder to look into the camera, she is alone in a professional photo studio,
+    black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair in a sleek
+    high ponytail
+  ref: out/reference/photo_ref/p07.jpg
+- id: st-b-p08-sit-sneaker
+  seed: 50070
+  prompt: full-body photo, she sits on the floor leaning on one hand, one leg folded under her, her other leg raised with her hand holding the sneaker near her shoulder, looking to the side, she is alone
+    in a professional photo studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks,
+    long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p08.jpg
+- id: st-b-p09-stand-front
+  seed: 50080
+  prompt: full-body photo, she stands facing the camera with her weight on one leg, one hand resting on her thigh, calm direct look into the camera, she is alone in a professional photo studio, black lace
+    balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p09.jpg
+- id: st-b-p10-kneel-arch
+  seed: 50090
+  prompt: full-body side view photo, she kneels on one knee with her other knee raised, both hands on the floor in front of her, her back arched and her head tilted back with eyes closed, ponytail falling
+    down her back, she is alone in a professional photo studio, black lace balconette bra and matching high-cut black lace briefs with thin straps over the hips, plain white retro running sneakers with
+    no logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p10.jpg
+- id: st-r-p01-recline
+  seed: 51000
+  prompt: full-body photo, she reclines on the floor on her side propped up on one straight arm, legs extended to the side, her head turned away looking off camera with a calm sultry gaze, she is alone
+    in a professional photo studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long
+    dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p01.jpg
+- id: st-r-p02-closeup
+  seed: 51010
+  prompt: extreme close-up of one half of her face, one dark brown eye, cheekbone and lips, loose strands of dark hair across the frame, intense calm look, she is alone in a professional photo studio, long
+    dark brunette hair in a sleek high ponytail
+  size:
+  - 896
+  - 1120
+- id: st-r-p03-quad-stretch
+  seed: 51020
+  prompt: full-body side view photo, she stands on one leg holding her other ankle behind her with both hands in a standing quad stretch, eyes lowered, head tilted down, she is alone in a professional photo
+    studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair in
+    a sleek high ponytail
+  ref: out/reference/photo_ref/p03.jpg
+- id: st-r-p04-arch-crop
+  seed: 51030
+  prompt: cropped photo from her neck to her thighs, her body arched on one hand and one knee, chin lifted out of frame, side view, focus on the curve of her back and waist, she is alone in a professional
+    photo studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long dark brunette
+    hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p04.jpg
+  appearance: 40-year-old woman, mature adult body, lean athletic figure, narrow waist, full high bust, long slim legs, natural skin with visible fine pores, glossy oxblood red manicured nails, long dark
+    brunette hair
+- id: st-r-p05-hip-sit
+  seed: 51040
+  prompt: full-body photo, she sits on one hip on the floor with one leg folded under her, leaning on one straight arm, looking straight into the camera with a confident calm gaze, she is alone in a professional
+    photo studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long dark brunette
+    hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p05.jpg
+- id: st-r-p06-back-hair
+  seed: 51050
+  prompt: photo from behind from her head to her thighs, she stands with her back to the camera, both hands raised twisting her ponytail, defined shoulders and back, she is alone in a professional photo
+    studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p06.jpg
+- id: st-r-p07-side-look
+  seed: 51060
+  prompt: three-quarter photo from the side, she stands in profile with one arm across her chest, turning her head over her shoulder to look into the camera, she is alone in a professional photo studio,
+    deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair in a sleek
+    high ponytail
+  ref: out/reference/photo_ref/p07.jpg
+- id: st-r-p08-sit-sneaker
+  seed: 51070
+  prompt: full-body photo, she sits on the floor leaning on one hand, one leg folded under her, her other leg raised with her hand holding the sneaker near her shoulder, looking to the side, she is alone
+    in a professional photo studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long
+    dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p08.jpg
+- id: st-r-p09-stand-front
+  seed: 51080
+  prompt: full-body photo, she stands facing the camera with her weight on one leg, one hand resting on her thigh, calm direct look into the camera, she is alone in a professional photo studio, deep bordeaux
+    satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p09.jpg
+- id: st-r-p10-kneel-arch
+  seed: 51090
+  prompt: full-body side view photo, she kneels on one knee with her other knee raised, both hands on the floor in front of her, her back arched and her head tilted back with eyes closed, ponytail falling
+    down her back, she is alone in a professional photo studio, deep bordeaux satin and lace bra with thin straps and matching high-cut bordeaux satin briefs, plain white retro running sneakers with no
+    logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p10.jpg
+- id: st-w-p01-recline
+  seed: 52000
+  prompt: full-body photo, she reclines on the floor on her side propped up on one straight arm, legs extended to the side, her head turned away looking off camera with a calm sultry gaze, she is alone
+    in a professional photo studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no
+    logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p01.jpg
+- id: st-w-p02-closeup
+  seed: 52010
+  prompt: extreme close-up of one half of her face, one dark brown eye, cheekbone and lips, loose strands of dark hair across the frame, intense calm look, she is alone in a professional photo studio, long
+    dark brunette hair in a sleek high ponytail
+  size:
+  - 896
+  - 1120
+- id: st-w-p03-quad-stretch
+  seed: 52020
+  prompt: full-body side view photo, she stands on one leg holding her other ankle behind her with both hands in a standing quad stretch, eyes lowered, head tilted down, she is alone in a professional photo
+    studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no logo and white crew socks,
+    long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p03.jpg
+- id: st-w-p04-arch-crop
+  seed: 52030
+  prompt: cropped photo from her neck to her thighs, her body arched on one hand and one knee, chin lifted out of frame, side view, focus on the curve of her back and waist, she is alone in a professional
+    photo studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no logo and white crew
+    socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p04.jpg
+  appearance: 40-year-old woman, mature adult body, lean athletic figure, narrow waist, full high bust, long slim legs, natural skin with visible fine pores, glossy oxblood red manicured nails, long dark
+    brunette hair
+- id: st-w-p05-hip-sit
+  seed: 52040
+  prompt: full-body photo, she sits on one hip on the floor with one leg folded under her, leaning on one straight arm, looking straight into the camera with a confident calm gaze, she is alone in a professional
+    photo studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no logo and white crew
+    socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p05.jpg
+- id: st-w-p06-back-hair
+  seed: 52050
+  prompt: photo from behind from her head to her thighs, she stands with her back to the camera, both hands raised twisting her ponytail, defined shoulders and back, she is alone in a professional photo
+    studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p06.jpg
+- id: st-w-p07-side-look
+  seed: 52060
+  prompt: three-quarter photo from the side, she stands in profile with one arm across her chest, turning her head over her shoulder to look into the camera, she is alone in a professional photo studio,
+    white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no logo and white crew socks, long
+    dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p07.jpg
+- id: st-w-p08-sit-sneaker
+  seed: 52070
+  prompt: full-body photo, she sits on the floor leaning on one hand, one leg folded under her, her other leg raised with her hand holding the sneaker near her shoulder, looking to the side, she is alone
+    in a professional photo studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no
+    logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p08.jpg
+- id: st-w-p09-stand-front
+  seed: 52080
+  prompt: full-body photo, she stands facing the camera with her weight on one leg, one hand resting on her thigh, calm direct look into the camera, she is alone in a professional photo studio, white high-cut
+    one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro running sneakers with no logo and white crew socks, long dark brunette hair
+    in a sleek high ponytail
+  ref: out/reference/photo_ref/p09.jpg
+- id: st-w-p10-kneel-arch
+  seed: 52090
+  prompt: full-body side view photo, she kneels on one knee with her other knee raised, both hands on the floor in front of her, her back arched and her head tilted back with eyes closed, ponytail falling
+    down her back, she is alone in a professional photo studio, white high-cut one-piece bodysuit with thin black piping on every edge, deep v neckline, open back with thin black straps, plain white retro
+    running sneakers with no logo and white crew socks, long dark brunette hair in a sleek high ponytail
+  ref: out/reference/photo_ref/p10.jpg

@@ -2,7 +2,7 @@
 Only the skeleton is taken from a reference (face keypoints off); faces, clothes and places come from the prompt.
 The output keeps the reference's aspect ratio (~1 MP). A scene without `ref` renders from the prompt alone.
 
-Spec (YAML): tier, count, scenes [{id, ref?, crop? [x0,y0,x1,y1 fractions], size? [w,h] (no ref), appearance?, seed, prompt}].
+Spec (YAML): tier, count, profile? (path, default character/profile_phone_40.yaml), scenes [{id, ref?, crop? [x0,y0,x1,y1 fractions], size? [w,h] (no ref), appearance?, seed, prompt}].
 `appearance` replaces the profile's (face) description for frames with no face in them, e.g. feet only.
   python scripts/ref_poses.py scenes/x_refs20.yaml --out out/dev/x-refs20 --url http://127.0.0.1:8192 [--only id,id]
 Files: <out>/<id>_<n>.png and <out>/<id>_skeleton.png.
@@ -81,7 +81,7 @@ def main() -> None:
     a = ap.parse_args()
     spec = yaml.safe_load(Path(a.spec).read_text())
     tier, count = spec["tier"], int(spec.get("count", 3))
-    prof = load_profile(PROFILE)
+    prof = load_profile(ROOT / spec["profile"] if spec.get("profile") else PROFILE)
     tpl = json.loads(GRAPH.read_text())
     def prompt_for(s: dict) -> str:
         p = dataclasses.replace(prof, appearance=s["appearance"]) if s.get("appearance") else prof

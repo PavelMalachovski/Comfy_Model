@@ -1,0 +1,12 @@
+# Studio editorial look (fitness-lingerie shoot on a seamless grey backdrop), 1 Dec 2026. Same face and body as
+# profile_phone_40.yaml; only the style changes from iPhone snapshot to a professional studio photo.
+name: "Roxana"
+trigger: "ohwxroxana"
+appearance: >-
+  40-year-old woman who looks exactly her age and great for it, well-rested fresh face, firm skin with a healthy glow, faint fine lines at the corners of her eyes when she smiles, a mature confident look, natural candid expression, slim oval face with a narrow jawline and slight natural asymmetry, high cheekbones, naturally full lips in their own natural soft rosy pink color with clear lip balm, soft natural sheen and visible lip lines, no lipstick, glossy oxblood red manicured nails, natural skin with visible fine pores and faint peach fuzz, long dark brunette hair with loose flyaway strands and baby hairs at the hairline, dark brown eyes, light everyday makeup with mascara, groomed brows and a little concealer, tall slender woman about 174 cm with long slim legs, lean athletic figure, narrow waist, full high bust
+style_suffix: >-
+  professional studio photo on a medium format camera, seamless light grey paper backdrop, large soft diffused key light
+  from the side, subtle rim light, soft shadow on the floor, smooth tonal gradient on the backdrop, sharp focus, natural skin
+  texture with a soft satin sheen, natural hands, high-end fitness fashion editorial
+video_negative: >-
+  child, teen, underage, nude, naked, topless, nipples, see-through, deformed, extra limbs, upskirt, underwear, blurry, low quality, distorted face, plastic skin, text, watermark
